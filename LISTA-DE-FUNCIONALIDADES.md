@@ -1,5 +1,3 @@
-## Lista de funcionalidades
-
 1. **Crear usuario**: Permite la creación y edición de usuarios dentro de la plataforma. Esta sección es útil para realizar pruebas o administrar quién tiene acceso a ciertas áreas del sistema, asignando roles y permisos según sea necesario.
 
 2. **Login**: Sistema de autenticación que permite el acceso a la plataforma mediante un nombre de usuario y contraseña. Proporciona una capa de seguridad, verificando las credenciales antes de permitir la entrada.
